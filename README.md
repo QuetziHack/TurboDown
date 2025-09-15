@@ -298,6 +298,7 @@ Permission is hereby granted, free of charge, to any person obtaining a copy...
 ## Autor / Mantenimiento
 
 * **Autor**: @QuetziHack.
-* **Contacto**: pepeltorochdo@gmail.com.
+* **Contacto**: quetzihack@gmail.com.
 * **Fecha**: Junio 2025.
 * **Versión inicial actualizda**: 1.0.1.
+
