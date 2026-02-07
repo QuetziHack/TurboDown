@@ -44,8 +44,9 @@ def pedir_directorio():
 def cargar_configuracion():
     """Carga configuración desde la carpeta de salida"""
     # Primero verificamos si existe config.json en la carpeta DEFAULT_OUTPUT
-    
     config_file = "config.json"
+    output_dir = Path(".") / config_file
+
 
     if not config_file.exists():
         # Preguntar al usuario dónde quiere guardar
