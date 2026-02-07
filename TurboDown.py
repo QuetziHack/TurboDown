@@ -17,7 +17,7 @@ from datetime import datetime
 # Configuración global
 VERSION = "1.0.3"
 MAX_RETRIES = 3
-DEFAULT_OUTPUT = Path.home() / "Música" / "TurboDown"
+DEFAULT_OUTPUT = Path.home() / "storage" /"music" / "TurboDown"
 SUPPORTED_DOMAINS = [
     'youtube.com', 'youtu.be', 'soundcloud.com', 'bandcamp.com',
     'vimeo.com', 'dailymotion.com', 'tiktok.com'
@@ -44,13 +44,13 @@ def pedir_directorio():
 def cargar_configuracion():
     """Carga configuración desde la carpeta de salida"""
     # Primero verificamos si existe config.json en la carpeta DEFAULT_OUTPUT
-    output_dir = DEFAULT_OUTPUT
-    config_file = output_dir / "config.json"
+    
+    config_file = "config.json"
 
     if not config_file.exists():
         # Preguntar al usuario dónde quiere guardar
         output_dir = pedir_directorio()
-        config_file = output_dir / "config.json"
+        config_file =  "config.json"
         config = {
             "output_dir": str(output_dir),
             "to_mp3": False,
@@ -69,7 +69,7 @@ def cargar_configuracion():
     except Exception as e:
         print(f"⚠️ No se pudo leer config.json ({e}), usando valores por defecto.")
         return {
-            "output_dir": str(DEFAULT_OUTPUT),
+            "output_dir": ,
             "to_mp3": False,
             "bitrate": "320"
         }
