@@ -6,3 +6,4 @@ lib64
 /venv
 downloads.log
 
+config.json
